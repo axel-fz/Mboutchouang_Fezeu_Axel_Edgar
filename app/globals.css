@@ -44,8 +44,19 @@
     }
   }
 
+  @keyframes float-y {
+    0%,
+    100% {
+      transform: translateY(-2px);
+    }
+    50% {
+      transform: translateY(2px);
+    }
+  }
+
   /* Animation shorthand */
   --animate-scroll: scroll 25s linear infinite;
+  --animate-float-y: float-y 1.4s ease-in-out infinite;
 }
 
 /* ================================
